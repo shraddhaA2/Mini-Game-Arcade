@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+    width:450px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+    color:white;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.scoreboard{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.score{
+    width:45%;
+    padding:10px;
+    background:rgba(255,255,255,.2);
+    border-radius:10px;
+}
+
+.score p{
+    font-size:28px;
+    margin-top:5px;
+    font-weight:bold;
+}
+
+#status{
+    margin:20px 0;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    grid-template-rows:repeat(3,100px);
+    gap:10px;
+    justify-content:center;
+}
+
+.cell{
+    background:white;
+    border:none;
+    border-radius:12px;
+    font-size:45px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cell:hover{
+    transform:scale(1.05);
+    background:#e7e7e7;
+}
+
+#restart{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    background:#ff9800;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#restart:hover{
+    background:#e68900;
+}
+
+.win{
+    background:#4CAF50 !important;
+    color:white;
+}
